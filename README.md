@@ -47,8 +47,6 @@ Soy **Analista Programador Universitario** egresado de la **Facultad de Ingenier
   <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/static/v1?label=&message=Spring%20Data%20JPA&color=6DB33F&style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA" />
 </div>
 
 - **Frontend:** JavaScript, TypeScript, HTML5, CSS3, React, Angular, RxJS
