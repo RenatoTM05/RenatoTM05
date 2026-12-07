@@ -45,10 +45,10 @@ Soy **Analista Programador Universitario** egresado de la **Facultad de Ingenier
 
 <div align="center">
   <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
-  <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Data JPA" />
 </div>
 
 - **Frontend:** JavaScript, TypeScript, HTML5, CSS3, React, Angular, RxJS
@@ -76,8 +76,8 @@ API REST desarrollada con **Java 21, Spring Boot, Spring Data JPA, MySQL y Swagg
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RenatoTM05&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub de Renato" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RenatoTM05&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados por Renato" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=RenatoTM05&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub de Renato" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RenatoTM05&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados por Renato" />
 </div>
 
 <div align="center">
@@ -99,6 +99,8 @@ API REST desarrollada con **Java 21, Spring Boot, Spring Data JPA, MySQL y Swagg
     <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
   </a>
   <a href="mailto:renatotrevisiolmontiel@gmail.com">
-    <img src="https://img.shields.io/badge/renatotrevisiolmontiel%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <br /><br />
+  <p>📧 <a href="mailto:renatotrevisiolmontiel@gmail.com">renatotrevisiolmontiel@gmail.com</a></p>
 </div>
