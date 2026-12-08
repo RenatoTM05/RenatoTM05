@@ -64,7 +64,7 @@ Plataforma académica de catálogo de videojuegos y reseñas desarrollada en equ
 - Base de datos **PostgreSQL** en clúster de alta disponibilidad (**Patroni, etcd y HAProxy**), optimización de consultas/índices y backups automatizados.
 - Entorno contenerizado con **Docker Compose**, monitoreo (**Prometheus y Grafana**) y automatización de flujos con **n8n**.
 
-### 🚚 Sistema de Gestión Logística y Seguimiento de Envíos *(agregá el link al repo si lo tenés subido)*
+### 🚚 [Sistema de Gestión Logística y Seguimiento de Envíos](https://gitlab.com/poo2025-grupo7/poo2025-grupo07)
 API REST en arquitectura en capas con **Java 21, Spring Boot, Spring Data JPA, MySQL y Swagger/OpenAPI** para administrar clientes, paquetes, vehículos, rutas y envíos.
 - Control del ciclo de vida de cada envío con historial, validaciones, manejo global de excepciones y notificaciones por correo.
 - Pruebas unitarias con **JUnit 5 y Mockito**, y generación de reportes en **PDF y Excel** por estado y rango de fechas.
